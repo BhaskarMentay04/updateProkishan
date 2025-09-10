@@ -1,0 +1,30 @@
+
+[
+    {
+        "title": "PM-KISAN Scheme",
+        "description": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a central sector scheme with 100% funding from Government of India. It has become operational from 1.12.2018.",
+        "benefits": "Under the scheme an income support of 6,000/- per year in three equal installments will be provided to all land holding farmer families.",
+        "eligibility": "All landholding farmer families, who have cultivable landholding in their names are eligible to get benefit under the scheme.",
+        "application_link": "https://pmkisan.gov.in/",
+        "state": "All",
+        "type_of_support": "Income Support"
+    },
+    {
+        "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+        "description": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is the government sponsored crop insurance scheme that integrates multiple stakeholders on a single platform.",
+        "benefits": "Provides insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests & diseases.",
+        "eligibility": "All farmers including sharecroppers and tenant farmers growing notified crops in the notified areas are eligible for coverage.",
+        "application_link": "https://pmfby.gov.in/",
+        "state": "All",
+        "type_of_support": "Insurance"
+    },
+    {
+        "title": "Soil Health Card Scheme",
+        "description": "It is a Government of India's scheme promoted by the Department of Agriculture & Co-operation under the Ministry of Agriculture and Farmers' Welfare.",
+        "benefits": "Will issue soil health cards to farmers every 2 years so as to provide a basis to address nutritional deficiencies in soil. It will also carry crop-wise recommendations of nutrients and fertilizers required for the individual farms to help farmers to improve productivity through judicious use of inputs.",
+        "eligibility": "All farmers are eligible.",
+        "application_link": "https://soilhealth.dac.gov.in/",
+        "state": "All",
+        "type_of_support": "Technical Support"
+    }
+]
