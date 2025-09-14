@@ -8,6 +8,7 @@ class Scheme(models.Model):
     application_link = models.URLField(default='')
     state = models.CharField(max_length=100, default='')
     type_of_support = models.CharField(max_length=100, default='')
+    required_documents = models.TextField(default='')
 
     def __str__(self):
         return self.title

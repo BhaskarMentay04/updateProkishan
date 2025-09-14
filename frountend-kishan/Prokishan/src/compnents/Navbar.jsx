@@ -48,9 +48,7 @@ const Navbar = () => {
       <nav style={styles.nav_container}>
         <div style={styles.logo}>MyLogo</div>
 
-        <div>
-          <input type="text" placeholder="Search..." style={styles.input} />
-        </div>
+        
 
         <div>
           <Link to="/" style={styles.link} className="naviteam"><span className="material-icons" style={{ verticalAlign: 'middle', marginRight: '5px', marginBottom: '4.5px' }}>home</span>Home</Link>

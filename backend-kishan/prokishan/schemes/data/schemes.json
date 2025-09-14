@@ -1,10 +1,10 @@
-
 [
     {
         "title": "PM-KISAN Scheme",
         "description": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) is a central sector scheme with 100% funding from Government of India. It has become operational from 1.12.2018.",
         "benefits": "Under the scheme an income support of 6,000/- per year in three equal installments will be provided to all land holding farmer families.",
         "eligibility": "All landholding farmer families, who have cultivable landholding in their names are eligible to get benefit under the scheme.",
+        "required_documents": "Aadhaar card, Landholding papers, Bank account details.",
         "application_link": "https://pmkisan.gov.in/",
         "state": "All",
         "type_of_support": "Income Support"
@@ -14,6 +14,7 @@
         "description": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is the government sponsored crop insurance scheme that integrates multiple stakeholders on a single platform.",
         "benefits": "Provides insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests & diseases.",
         "eligibility": "All farmers including sharecroppers and tenant farmers growing notified crops in the notified areas are eligible for coverage.",
+        "required_documents": "Aadhaar card, Land records, Bank passbook, Sowing declaration.",
         "application_link": "https://pmfby.gov.in/",
         "state": "All",
         "type_of_support": "Insurance"
@@ -23,8 +24,59 @@
         "description": "It is a Government of India's scheme promoted by the Department of Agriculture & Co-operation under the Ministry of Agriculture and Farmers' Welfare.",
         "benefits": "Will issue soil health cards to farmers every 2 years so as to provide a basis to address nutritional deficiencies in soil. It will also carry crop-wise recommendations of nutrients and fertilizers required for the individual farms to help farmers to improve productivity through judicious use of inputs.",
         "eligibility": "All farmers are eligible.",
+        "required_documents": "Aadhaar card, Land documents, Soil sample.",
         "application_link": "https://soilhealth.dac.gov.in/",
         "state": "All",
         "type_of_support": "Technical Support"
+    },
+    {
+        "title": "Pradhan Mantri Kisan Maan-Dhan Yojana (PM-KMY)",
+        "description": "This is a voluntary and contributory pension scheme for small and marginal farmers.",
+        "benefits": "Farmers between the ages of 18 and 40 can opt for the scheme and contribute a monthly amount to receive a guaranteed pension of ₹3,000 per month after the age of 60.",
+        "eligibility": "Small and marginal farmers between the ages of 18 and 40.",
+        "required_documents": "Aadhaar card, Bank account details.",
+        "application_link": "https://maandhan.in/",
+        "state": "All",
+        "type_of_support": "Pension"
+    },
+    {
+        "title": "Kisan Credit Card (KCC) Scheme",
+        "description": "The KCC scheme provides farmers with timely and affordable credit.",
+        "benefits": "Short-term credit can be used for purchasing seeds, fertilizers, pesticides, and for other agricultural and allied activities.",
+        "eligibility": "All farmers, animal husbandry farmers and fisheries farmers.",
+        "required_documents": "Aadhaar card, Land documents, Bank account details.",
+        "application_link": "https://www.sbi.co.in/web/agri-rural/agriculture-banking/crop-finance/kisan-credit-card-kcc",
+        "state": "All",
+        "type_of_support": "Credit"
+    },
+    {
+        "title": "Pradhan Mantri Krishi Sinchai Yojana (PMKSY)",
+        "description": "This scheme aims to ensure access to water for every farm ('Har Khet Ko Pani') and improve water use efficiency through 'Per Drop More Crop'.",
+        "benefits": "Financial assistance for irrigation systems and water management.",
+        "eligibility": "All farmers.",
+        "required_documents": "Aadhaar card, Land documents, Water source details.",
+        "application_link": "https://pmksy.gov.in/",
+        "state": "All",
+        "type_of_support": "Irrigation"
+    },
+    {
+        "title": "Paramparagat Krishi Vikas Yojana (PKVY)",
+        "description": "This scheme promotes organic farming through a cluster-based approach.",
+        "benefits": "Provides financial assistance to farmers for certification, training, and procurement of organic inputs.",
+        "eligibility": "Any farmer/group of farmers can avail the benefit of the scheme.",
+        "required_documents": "Aadhaar card, Land documents, Organic farming certification (if any).",
+        "application_link": "https://pgsindia-ncof.gov.in/pkvy/index.aspx",
+        "state": "All",
+        "type_of_support": "Organic Farming"
+    },
+    {
+        "title": "National Agriculture Market (e-NAM)",
+        "description": "This is an online trading platform for agricultural commodities in India.",
+        "benefits": "Aims to create a unified national market for agricultural commodities, enabling farmers to get better prices for their produce.",
+        "eligibility": "All farmers and traders.",
+        "required_documents": "Aadhaar card, Bank account details, Agri-produce details.",
+        "application_link": "https://www.enam.gov.in/web/",
+        "state": "All",
+        "type_of_support": "Market Access"
     }
 ]
