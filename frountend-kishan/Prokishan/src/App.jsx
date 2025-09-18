@@ -4,6 +4,7 @@ import Home from './compnents/Home';
 import Register from './compnents/register';
 import Contact from './compnents/Contact';
 import SchemesPage from './compnents/SchemesPage';
+import DiseaseIdentifier from './compnents/DiseaseIdentifier';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 function App() {
@@ -33,6 +34,9 @@ function App() {
 
         {/* Schemes Page */}
         <Route path="/schemes" element={<SchemesPage />} />
+
+        {/* Disease Identifier Page */}
+        <Route path="/disease-identifier" element={<DiseaseIdentifier />} />
       </Routes>
     </Router>
   );
